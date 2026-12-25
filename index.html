@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>词素花园 · 英语词根词缀闪卡</title>
+<meta name="description" content="学习英语前缀、词根、后缀，翻看中英闪卡，收藏生词、复习例词。">
+<link rel="icon" href="leaf.svg"><link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script><script src="main.js" defer></script>
+</head>
+<body>
+<header><div class="bar">
+<a href="#study" class="brand"><img width="39" height="39" src="leaf.svg" alt="">词素花园</a>
+<nav><a href="#study" data-view="study"><i data-i="cards"></i>闪卡练习</a><a href="#words" data-view="words"><i data-i="book"></i>分类词库</a><a href="#saved" data-view="saved"><i data-i="mark"></i>我的收藏</a></nav>
+<button id="stats" title="查看学习进度"><span class="ring"></span><span>已掌握 <b id="known">0</b><span id="total"></span></span></button>
+</div></header>
+<main>
+<div class="tools">
+<div class="tabs" id="tabs"><button>全部</button><button>前缀</button><button>词根</button><button>后缀</button></div>
+<div class="right">
+<label class="pick"><i data-i="cards"></i><select id="kind" aria-label="选择卡片类型"><option>词素卡</option><option>例词卡</option></select><i data-i="down"></i></label>
+<button class="plain" id="mix" title="随机打乱卡片顺序"><i data-i="mix"></i>打乱</button>
+</div></div>
+<section id="practice">
+<div id="scope"></div>
+<div class="paper" id="paper">
+<div class="top"><span id="badge"></span><span id="idx"></span><button id="save" aria-label="收藏"></button></div>
+<div id="content" role="button" tabindex="0" aria-label="翻转卡片" aria-live="polite"></div>
+</div>
+<div id="controls"></div>
+<div id="keys"></div>
+<div id="complete" hidden></div>
+</section>
+<section id="library" hidden>
+<div class="search"><i data-i="search"></i><input type="search" id="search" placeholder="搜索词素、英文例词或中文释义" aria-label="搜索词库"></div>
+<div class="results"><label class="pick"><select id="filter" aria-label="按学习状态筛选"><option>全部状态</option><option>待复习</option><option>已掌握</option><option>未学习</option></select><i data-i="down"></i></label><span id="found"></span><button id="start" class="primary">开始练习</button></div>
+<div id="rows"></div><div id="pages"></div>
+</section>
+</main>
+<footer><button id="about">词库说明</button><span>·</span><a href="https://thoughtfullearning.com/inquireHSbook/pg166" target="_blank" rel="noopener">Thoughtful Learning</a><span>·</span><span id="local">进度保存在本机</span></footer>
+<dialog><div class="modal"><button id="close" aria-label="关闭"><i data-i="close"></i></button><div id="modalbody"></div></div></dialog>
+<div role="status" id="notice"></div>
+</body></html>
